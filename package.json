@@ -1,6 +1,5 @@
 {
-  "name": "bfex",
-  "private": true,
+  "name": "@liaoxyucm/bfex",
   "version": "2026.9.30",
   "type": "module",
   "scripts": {
